@@ -1,1 +1,2 @@
-# stellix-demo-2
+# Zelix Demo
+A small demo project.
